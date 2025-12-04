@@ -9,7 +9,8 @@ import Books from './pages/Books.jsx';
 import { books } from './data.js';
 import Cart from './pages/Cart.jsx';
 import React, { useEffect, useState } from 'react';
-import Bookinfo from './BookInfo.jsx';
+import Bookinfo from './pages/BookInfo.jsx';
+
 
 library.add(faBars, faTimes, faBolt, faBookOpen, faTags, faStar, faStarHalfAlt, faSpinner, faArrowLeft, faShoppingCart)
 

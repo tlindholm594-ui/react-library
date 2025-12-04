@@ -17,7 +17,7 @@ return (
                 <div className="books">
                     {books.filter(book => book.rating === 5)
                     .slice(0, 4)                       
-                    .map(book => <Book books={books} key={books.id} />
+                    .map(books => <Book books={books} key={books.id} />
                     )}
                 </div>
            </div>

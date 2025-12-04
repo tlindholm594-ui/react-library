@@ -4,9 +4,8 @@ import Rating from "./Rating";
 import Price from "./Price";
 import { Link } from "react-router-dom";
 import { books } from "../../data";
-import Books from "../../pages/Books";
 
-const Features = ({ book, title, description, image, ctaText, onCtaClick }) => {
+const Features = ({ book, salePrice, originalPrice, Price, title, description, image, ctaText, onCtaClick }) => {
   return (
     <div className="book">
       <Link to={`/books/${books.id}`}>
