@@ -1,19 +1,20 @@
-import React from 'react';
-import { books } from '../../data.js';
+import React from "react";
 
 const Price = ({ salePrice, originalPrice }) => {
-    <div className="book__price">
-        {books.salePrice ? (
-          <>
+    return (
+        <div className="book__price">
+         {salePrice ? (
+            <>
             <span className="book__price--normal">
-              ${books.originalPrice.toFixed(2)}</span>
-            ${books.salePrice.toFixed(2)}
-          </>
-        ) : (
-              <>
-              ${books.originalPrice}
-              </>
-            )};
-      </div>
-}
+                ${originalPrice.toFixed(2)}
+            </span>
+            ${salePrice.toFixed(2)}
+            </>
+         ) : (
+            <> ${originalPrice.toFixed(2)}</>
+         )}
+        </div>
+    );
+};
+
 export default Price;
